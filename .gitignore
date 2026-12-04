@@ -27,3 +27,6 @@ dist-ssr
 *.csv
 !example.csv
 *.xlsx
+# cloudflare
+.wrangler
+.dev.vars*
