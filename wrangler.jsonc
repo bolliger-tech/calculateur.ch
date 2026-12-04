@@ -3,6 +3,10 @@
   "name": "calculateur-ch",
   "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
+  "routes": [
+    { "pattern": "calculateur.ch", "custom_domain": true },
+    { "pattern": "www.calculateur.ch", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
